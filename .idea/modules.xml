@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/DB_for_Authomation.iml" filepath="$PROJECT_DIR$/.idea/DB_for_Authomation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/DB_for_Authomation_for_students.iml" filepath="$PROJECT_DIR$/.idea/DB_for_Authomation_for_students.iml" />
     </modules>
   </component>
 </project>
